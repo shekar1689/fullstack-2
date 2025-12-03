@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Expense Tracker</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <style>
+    #expense-form {
+      margin: 10px;
+    }
+    #filters {
+      margin: 10px;
+    }
+    #expense-table {
+      margin: 10px;
+      border: 1px solid;
+    }
+    #expense-table th {
+      background-color: #f4f4f4;
+    }
+    #expense-table td {
+      border-bottom: 1px solid #f4f4f4;
+    }
+    #expense-table td,
+    th {
+      padding: 10px;
+      width: 300px;
+    }
+  </style>
+  <body>
+    <h1>Smart Expense Tracker</h1>
+
+    <!-- Expense Form -->
+    <form id="expense-form">
+      <input type="number" id="amount" placeholder="Amount" required />
+      <input type="date" id="date" required />
+      <input type="text" id="description" placeholder="Description" required />
+      <select id="category" required>
+        <option value="Food">Food</option>
+        <option value="Travel">Travel</option>
+        <option value="Bills">Bills</option>
+      </select>
+      <button type="submit">Add Expense</button>
+    </form>
+
+    <!-- Filters & Sorting -->
+    <div id="filters">
+      <select id="filter-category">
+        <option value="All">All catrgories</option>
+        <option value="Food">Food</option>
+        <option value="Travel">Travel</option>
+        <option value="Bills">Bills</option>
+      </select>
+
+      <select id="sort-by">
+        <option value="date">Select an option</option>
+        <option value="date">Sort by Date</option>
+        <option value="amount">Sort by Amount</option>
+      </select>
+
+      <!-- <button id="apply-filters">Apply</button> -->
+    </div>
+
+    <!-- Expenses Table -->
+    <table id="expense-table">
+      <thead>
+        <tr>
+          <th>Amount</th>
+          <th>Category</th>
+          <th>Date</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Expenses will be rendered here dynamically -->
+      </tbody>
+    </table>
+
+    <script src="/bundle.js"></script>
+  </body>
+</html>

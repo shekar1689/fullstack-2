@@ -1,0 +1,60 @@
+{
+  "expenses": [
+    {
+      "id": 1741443095050,
+      "amount": 1,
+      "date": "1111-11-11",
+      "description": "bill one",
+      "category": "Food"
+    },
+    {
+      "id": 1741443111301,
+      "amount": 2,
+      "date": "22002-02-22",
+      "description": "bill2",
+      "category": "Food"
+    },
+    {
+      "id": 1741443125610,
+      "amount": 3,
+      "date": "3003-03-03",
+      "description": "bill3",
+      "category": "Travel"
+    },
+    {
+      "id": 1741443138630,
+      "amount": 4,
+      "date": "2004-04-04",
+      "description": "bill4",
+      "category": "Travel"
+    },
+    {
+      "id": 1741443152621,
+      "amount": 5,
+      "date": "2005-05-05",
+      "description": "bill5",
+      "category": "Bills"
+    },
+    {
+      "id": 1741443165738,
+      "amount": 6,
+      "date": "2006-06-06",
+      "description": "bill6",
+      "category": "Bills"
+    },
+    {
+      "id": 1741443908243,
+      "amount": 7,
+      "date": "2007-07-07",
+      "description": "bill7",
+      "category": "Bills"
+    },
+    {
+      "id": 1741444115671,
+      "amount": 8,
+      "date": "2008-08-08",
+      "description": "bill8",
+      "category": "Bills"
+    }
+  ]
+}
